@@ -109,16 +109,16 @@
     "url": "https://emanage.toitu.co.nz",
     "icon": "https://icons.duckduckgo.com/ip3/emanage.toitu.co.nz.ico",
     "slug": "emanage",
-    "status": "up",
+    "status": "down",
     "uptime": "99.19%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.88%",
     "time": 1309,
-    "timeDay": 1650,
+    "timeDay": 1768,
     "timeWeek": 1692,
-    "timeMonth": 1628,
+    "timeMonth": 1638,
     "timeYear": 1310,
     "dailyMinutesDown": {
       "2026-06-27": 72,
@@ -167,7 +167,7 @@
       "2026-09-23": 1112,
       "2026-10-21": 25,
       "2026-10-22": 20,
-      "2026-12-12": 2
+      "2026-12-12": 0
     }
   },
   {
